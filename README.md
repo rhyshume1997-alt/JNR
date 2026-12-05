@@ -1,5 +1,9 @@
 # J.N.R. Engineering website
 
+## Built with Grok
+
+This project was built mostly with [Grok](https://grok.com) by xAI, used for architecture, code generation and iteration, with ChatGPT and Claude used to finish and polish it.
+
 Static HTML, CSS and a little JavaScript, hosted on Vercel, plus one serverless function for the quote form.
 
 ## Quote form
